@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+celery
+redis
+pdfplumber
+python-docx
+python-pptx
+pydantic
+python-multipart
